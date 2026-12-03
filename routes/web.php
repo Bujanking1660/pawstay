@@ -12,7 +12,7 @@ Route::get('/', function () {
     return redirect()->route(Auth::check() ? 'home' : 'login');
 });
 
-Auth::routes(['register' => false]);
+Auth::routes(['register' => false, 'reset' => false]);
 
 Route::middleware('auth')->group(function () {
     Route::get('/home', [HomeController::class, 'index'])->name('home');

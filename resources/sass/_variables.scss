@@ -1,7 +1,31 @@
 // Body
-$body-bg: #f8fafc;
+$body-bg: #f6f4ee;
+$body-color: #22302f;
 
 // Typography
-$font-family-sans-serif: 'Nunito', sans-serif;
-$font-size-base: 0.9rem;
-$line-height-base: 1.6;
+$font-family-sans-serif: 'Nunito', system-ui, -apple-system, 'Segoe UI', sans-serif;
+$font-size-base: 0.94rem;
+$line-height-base: 1.65;
+$headings-font-weight: 800;
+
+// Theme colors
+$primary: #0f4c4c;
+$secondary: #64748b;
+$success: #2f9e6f;
+$info: #3b82f6;
+$warning: #f28c5b;
+$danger: #d9534f;
+$light: #f7f4ec;
+$dark: #123b3b;
+
+// Components
+$border-radius: 0.7rem;
+$border-radius-sm: 0.5rem;
+$border-radius-lg: 1.05rem;
+$card-border-width: 0;
+$card-cap-bg: #ffffff;
+$input-border-color: #dfe7e4;
+$input-btn-focus-width: 0.22rem;
+$input-btn-focus-color: rgba(15, 76, 76, 0.14);
+$link-color: $primary;
+$link-hover-color: #0a3535;

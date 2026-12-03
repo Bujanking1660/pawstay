@@ -29,24 +29,29 @@
     @enderror
 </div>
 
-<div class="mb-3">
-    <label for="umur" class="form-label">Umur (tahun)</label>
-    <input type="number" id="umur" name="umur" value="{{ old('umur', $kucing->umur ?? '') }}" class="form-control @error('umur') is-invalid @enderror" min="0" max="255" required>
-    @error('umur')
-        <div class="invalid-feedback">{{ $message }}</div>
-    @enderror
-</div>
-
-<div class="mb-3">
-    <label for="jenis_kelamin" class="form-label">Jenis Kelamin</label>
-    <select id="jenis_kelamin" name="jenis_kelamin" class="form-select @error('jenis_kelamin') is-invalid @enderror" required>
-        <option value="">-- Pilih Jenis Kelamin --</option>
-        <option value="jantan" @selected(old('jenis_kelamin', $kucing->jenis_kelamin ?? '') === 'jantan')>Jantan</option>
-        <option value="betina" @selected(old('jenis_kelamin', $kucing->jenis_kelamin ?? '') === 'betina')>Betina</option>
-    </select>
-    @error('jenis_kelamin')
-        <div class="invalid-feedback">{{ $message }}</div>
-    @enderror
+<div class="row">
+    <div class="col-md-6">
+        <div class="mb-3">
+            <label for="umur" class="form-label">Umur (tahun)</label>
+            <input type="number" id="umur" name="umur" value="{{ old('umur', $kucing->umur ?? '') }}" class="form-control @error('umur') is-invalid @enderror" min="0" max="255" placeholder="Contoh: 2" required>
+            @error('umur')
+                <div class="invalid-feedback">{{ $message }}</div>
+            @enderror
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="mb-3">
+            <label for="jenis_kelamin" class="form-label">Jenis Kelamin</label>
+            <select id="jenis_kelamin" name="jenis_kelamin" class="form-select @error('jenis_kelamin') is-invalid @enderror" required>
+                <option value="">-- Pilih Jenis Kelamin --</option>
+                <option value="jantan" @selected(old('jenis_kelamin', $kucing->jenis_kelamin ?? '') === 'jantan')>Jantan</option>
+                <option value="betina" @selected(old('jenis_kelamin', $kucing->jenis_kelamin ?? '') === 'betina')>Betina</option>
+            </select>
+            @error('jenis_kelamin')
+                <div class="invalid-feedback">{{ $message }}</div>
+            @enderror
+        </div>
+    </div>
 </div>
 
 <div class="mb-3">
