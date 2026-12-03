@@ -39,7 +39,9 @@ Pencatatan penitipan kucing secara manual (buku atau chat) rawan hilang, sulit d
 | `paket_layanan` | jenis paket dan harga per hari | hasMany `penitipan` |
 | `penitipan` | transaksi penitipan | belongsTo `kucing`, belongsTo `paket_layanan` |
 
-(Tambahkan gambar ERD di sini: `docs/erd.png`)
+![ERD PawStay](docs/erd.png)
+
+Screenshot halaman aplikasi tersedia di folder [`docs/screenshots`](docs/screenshots).
 
 ## Cara Menjalankan
 
@@ -91,8 +93,8 @@ Buka `http://127.0.0.1:8000`.
 
 | Nama | NIM | Kelas | Kontribusi |
 |---|---|---|---|
-| Rizkya Gusnaldy Kalia | (NIM) | (Kelas) | Setup Laravel + auth (Laravel UI), perbaikan test, Gate `admin`, layout Blade/Bootstrap, CRUD Pemilik & Kucing |
-| Nitto Novero | (NIM) | (Kelas) | Migration/model paket layanan & penitipan, seeder, CRUD Paket Layanan & Penitipan, Dashboard, README |
+| Rizkya Gusnaldy Kalia | 10124190 | IF - 5 | Setup Laravel + auth (Laravel UI), perbaikan test, Gate `admin`, layout Blade/Bootstrap, CRUD Pemilik & Kucing |
+| Nitto Novero | 10124183 | IF - 5 | Migration/model paket layanan & penitipan, seeder, CRUD Paket Layanan & Penitipan, Dashboard, README |
 
 ## Status Pengembangan
 
@@ -101,11 +103,11 @@ Buka `http://127.0.0.1:8000`.
 - [x] Fase 3 – Gate `admin`, layout utama, partial, dan validasi Bahasa Indonesia
 - [x] Fase 4 – CRUD Pemilik
 - [x] Fase 5 – CRUD Kucing
-- [ ] Fase 6 – CRUD Paket Layanan
-- [ ] Fase 7 – CRUD Penitipan
+- [x] Fase 6 – CRUD Paket Layanan
+- [x] Fase 7 – CRUD Penitipan
 - [ ] Fase 7b (opsional) – Foto kucing
-- [ ] Fase 8 – Dashboard
-- [ ] Fase 9 – Pengujian dan perapian
+- [x] Fase 8 – Dashboard
+- [x] Fase 9 – Pengujian dan perapian
 - [ ] Fase 10 – Dokumentasi akhir (ERD, screenshot, tes clone bersih)
 
 ## Panduan Lanjutan untuk Anggota 2 (Nitto)
@@ -113,7 +115,7 @@ Buka `http://127.0.0.1:8000`.
 > **Prasyarat:** branch `dev` sudah berisi pekerjaan Fase 1–5. Jalankan `git pull origin dev` sebelum mulai.
 >
 > Bagian ini adalah instruksi kerja untuk AI agent di laptop Nitto.
-> Status terakhir: Fase 1–5 selesai, `php artisan test` = **27 passed (84 assertions)**.
+> Status terakhir: Fase 1–9 selesai, `php artisan test` = **49 passed (164 assertions)**.
 
 ### Kondisi proyek saat ini
 
