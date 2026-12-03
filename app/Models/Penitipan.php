@@ -40,4 +40,14 @@ class Penitipan extends Model
     {
         return $this->belongsTo(PaketLayanan::class);
     }
+
+    /**
+     * Hitung total biaya berdasarkan lama menginap dan harga paket.
+     */
+    public function hitungTotalBiaya(): int
+    {
+        $lama = max(1, (int) $this->tanggal_masuk->diffInDays($this->tanggal_keluar));
+
+        return $lama * $this->paketLayanan->harga_per_hari;
+    }
 }
