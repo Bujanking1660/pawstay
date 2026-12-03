@@ -47,8 +47,9 @@ Prasyarat: PHP 8.2+, Composer, Node.js + npm, MySQL (disarankan Laragon).
 
 ```bash
 # 1. Clone repository
-git clone <URL_REPOSITORY>
+git clone https://github.com/Bujanking1660/pawstay.git
 cd pawstay
+git checkout dev
 
 # 2. Install dependency
 composer install
@@ -133,7 +134,7 @@ Akun demo:
 ### Verifikasi awal di laptop Nitto
 
 ```bash
-git clone <URL_REPOSITORY> pawstay
+git clone https://github.com/Bujanking1660/pawstay.git pawstay
 cd pawstay
 git checkout dev
 
